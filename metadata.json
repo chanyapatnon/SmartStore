@@ -1,0 +1,6 @@
+{
+  "name": "SMART STORE AI",
+  "description": "AI-powered customer service, sales pipeline, deterministic order validation, human approval gate, and delivery handover platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
